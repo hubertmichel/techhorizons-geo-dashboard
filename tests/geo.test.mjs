@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {normalize,citationStats,searchStats,csvParse,csvMake,dateRange,isTarget} from '../app/lib/geo.mjs';
+const seed=JSON.parse(readFileSync(new URL('../app/lib/seed.json',import.meta.url),'utf8'));
+assert.equal(seed.questions.length,30);assert.equal(new Set(seed.questions.map(q=>q.id)).size,30);assert.equal(seed.pages.length,7);
+assert.equal(citationStats([]).rate,null);
+const input={questionId:'Q01',engine:'ChatGPT',testedAt:'2026-11-18T09:00:00Z',iteration:1,campaign:'2026-11 baseline',surface:'Interface',mode:'Recherche web',citation:'Non',answer:'Observation synthétique de test unitaire, jamais utilisée comme donnée de production.',mention:true,verified:true,searchUsed:true};
+const no=normalize('citation',input),yes=normalize('citation',{...input,engine:'Gemini',citation:'Oui',sourceUrl:'https://techhorizons.fr/guides/roi-agents-ia/?utm_source=test'}),pending=normalize('citation',{...input,engine:'Copilot',verified:false});
+assert.equal(citationStats([no,yes,pending]).evaluated,2);assert.equal(citationStats([no,yes,pending]).rate,.5);assert.equal(citationStats([no,yes,pending]).mentions,2);assert.equal(normalize('citation',input).id,no.id);assert.equal(normalize('citation',{...input,archived:true}).archived,true);assert.equal(citationStats([{...yes,archived:true}]).rate,null);
+assert.throws(()=>normalize('citation',{...input,citation:'Oui',sourceUrl:'https://techhorizons.fr.evil.invalid/'}));assert.equal(isTarget('javascript:alert(1)'),false);assert.throws(()=>normalize('citation',{...input,rank:-1}));assert.throws(()=>normalize('citation',{...input,mode:''}));assert.throws(()=>normalize('citation',{...input,answer:'',proofUrl:''}));
+const api=normalize('citation',{...input,surface:'API',citation:'Oui',sourceUrl:'https://techhorizons.fr/'});assert.equal(citationStats([no,api].filter(r=>r.surface==='Interface')).rate,0);assert.equal(citationStats([no,api].filter(r=>r.surface==='API')).rate,1);
+const rows=[normalize('gscPage',{date:'2026-11-17',page:'https://techhorizons.fr/',clicks:10,impressions:100,position:2}),normalize('gscPage',{date:'2026-11-17',page:'https://techhorizons.fr/guides/roi-agents-ia/',clicks:0,impressions:300,position:6})];
+assert.equal(searchStats(rows).ctr,.025);assert.equal(searchStats(rows).position,5);assert.equal(searchStats([]).clicks,null);assert.equal(searchStats([{clicks:0,impressions:0,position:0}]).clicks,0);assert.throws(()=>normalize('gscPage',{date:'2026-11-17',page:'https://techhorizons.fr/',clicks:2,impressions:1,position:1}));
+const csv=csvParse('\uFEFFdate;page;clicks;impressions;position\r\n2026-11-17;https://techhorizons.fr/;1;10;"2,5"');assert.equal(normalize('gscPage',csv[0]).position,2.5);assert.equal(csvParse('a,b\n"une, valeur","deux\nlignes"')[0].b,'deux\nlignes');assert.throws(()=>csvParse('a,b\n"non fermé,b'));assert.throws(()=>csvParse('a,b\n1'));assert.ok(csvMake([{v:'=HYPERLINK("x")'}],['v']).includes("'=HYPERLINK"));
+assert.deepEqual(dateRange(28,new Date('2026-11-18T10:00:00Z')),{start:'2026-10-21',end:'2026-11-17',previousStart:'2026-09-23',previousEnd:'2026-10-20'});
+console.log('GEO checks passed: source panel; missing versus zero; evidence rules; API/interface separation; weighted Google metrics; CSV validation; idempotent identifiers; restorable archive state.');

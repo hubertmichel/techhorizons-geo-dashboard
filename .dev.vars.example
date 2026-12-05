@@ -1,0 +1,6 @@
+# Exemple local Wrangler. Copier en .dev.vars ; ne pas commiter les valeurs réelles.
+GSC_SERVICE_ACCOUNT_JSON=""
+GSC_PROPERTY="https://techhorizons.fr/"
+OPENAI_API_KEY=""
+GEO_OPENAI_ENABLED="false"
+GEO_OPENAI_MODEL="gpt-4.1-mini"

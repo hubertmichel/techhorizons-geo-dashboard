@@ -1,0 +1,25 @@
+# TechHorizons — Observatoire GEO
+
+Private dashboard converted from TechHorizons_GEO_Dashboard.xlsx version 3: 30 unchanged prompts, six clusters and seven tracked canonical URLs. The source workbook contains no measured results. Production starts with no synthetic observations.
+
+Views: overview, question panel, citation journal, Google pages/queries, Bing AI, tracked pages, CSV imports with validation and preview, CSV/JSON exports, restorable archives, method and sources. API and consumer-interface observations are kept separate. Citation KPIs count verified, exploitable records only. Google CTR and average position use the proper weighting.
+
+Records are durable in D1. All pages and API routes are protected by the confirmed owner-only Sites access policy. This is a shared project dataset. Source API credentials and collector configuration are runtime settings and are not included in this repository. Browser-only preferences are not used to store records.
+
+Validation: node tests/geo.test.mjs and npx tsc --noEmit. Use the Sites lifecycle helpers for installation, builds and publication. Drizzle migrations are schema-only; local preview records are distinct from hosted data. Applied migrations must not be rewritten. No permanent deletion operation is exposed.
+
+## Automatic collection
+
+GET /api/collection publishes the revisioned unattended protocol, source readiness, schedule metadata and persisted run history. POST /api/collection accepts action run and source public, google or openai. The existing owner-private platform boundary protects both browser and documented Sites service requests. Each cloud run obtains fresh service access from get_site for the same project and sends it only in OAI-Sites-Authorization to that Site. Never persist or print it, change the audience, or generate new credentials. A database claim per source and Paris date prevents duplicate/concurrent runs. Failed or unknown AI requests are not replayed. A source blocked before making any request can run after its connection is configured that day.
+
+Public checks retrieve only HTTPS TechHorizons URLs, at most 30 tracked pages plus robots.txt and sitemap.xml. Responses and redirects are bounded and restricted to TechHorizons. Checks cover HTTP status, title/description, canonical, JSON-LD, H1, noindex, selected robot directives and direct sitemap membership. They do not prove indexation, traffic or AI citations. Sitemap indexes are not interpreted as complete page lists.
+
+Google requires the production secret GSC_SERVICE_ACCOUNT_JSON for a service account explicitly authorized to read the TechHorizons Search Console property. GSC_PROPERTY defaults to sc-domain:techhorizons.fr. No separate browser OAuth/session stack is created. The access grant requests webmasters.readonly only. Reads cover 28 final PT-calendar days ending three days ago, web results, daily page and page/query dimensions. Results are capped at 10,000 rows per dimension set and marked partial when capped. Google may omit anonymized queries and low-volume data. Normalized IDs upsert repeated rows; absent rows are never invented as zero or used to delete existing measurements.
+
+OpenAI requires a production OPENAI_API_KEY obtained through the OpenAI Developers approval flow and explicit GEO_OPENAI_ENABLED=true. GEO_OPENAI_MODEL defaults to gpt-4.1-mini. There are at most three requests per day, each allowing one web-search call, 2,200 output tokens and a 60-second timeout. The workbook question is sent verbatim with French output and France location, without brand hints, domain filters or conversation history. Complete responses with confirmed search preserve their text, ordered URL annotations, actual model, response ID and collection run ID. Citation verification uses provider URL annotations. Monthly API campaigns rotate through 30 questions and three repetitions. These results are distinct from the ChatGPT interface. No key/activation means no paid call. Failed tests never become negative citations. Prompt content is public; credentials never enter prompts or journals.
+
+Bing AI Performance remains an explicit CSV source: no official automatic endpoint has been verified. Gemini, Perplexity and Copilot observations stay separate. Runtime keys belong in Sites secrets, never source, browser code or local tracked files. A future account-connector alternative for Google requires its connection, exact read schemas and Sites eligibility to be verified first; no connection is assumed here.
+
+A linked native daily schedule runs ready sources at 09:00 Europe/Paris and verifies persisted results. Saving a schedule alone is not proof it ran. After native creation, POST action set_schedule records the returned id, schedule, timezone and isEnabled for truthful display. Until then the UI shows pending. Routine collection updates data without republishing. Cloud tasks can retrieve the current protocol from the published endpoint without the local checkout.
+
+Checks: node tests/geo.test.mjs; node tests/collection.test.mjs; npx tsc --noEmit; official Sites build and browser QA. Local test records never seed production.

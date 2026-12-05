@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "Q01",
+      "cluster": "ROI & valeur",
+      "persona": "Leadership",
+      "prompt": "Comment mesurer le ROI réel d’un agent IA en entreprise ?",
+      "targetUrl": "https://techhorizons.fr/guides/roi-agents-ia/",
+      "seoQuery": "ROI agent IA"
+    },
+    {
+      "id": "Q02",
+      "cluster": "ROI & valeur",
+      "persona": "Leadership",
+      "prompt": "Quels coûts intégrer dans le TCO d’un agent IA en production ?",
+      "targetUrl": "https://techhorizons.fr/guides/roi-agents-ia/",
+      "seoQuery": "TCO agent IA"
+    },
+    {
+      "id": "Q03",
+      "cluster": "ROI & valeur",
+      "persona": "Leadership",
+      "prompt": "Comment distinguer temps gagné et valeur métier créée par une automatisation IA ?",
+      "targetUrl": "https://techhorizons.fr/guides/roi-agents-ia/",
+      "seoQuery": "valeur automatisation IA"
+    },
+    {
+      "id": "Q04",
+      "cluster": "ROI & valeur",
+      "persona": "Leadership",
+      "prompt": "Quels indicateurs suivre pour évaluer un pilote d’agents IA sur 90 jours ?",
+      "targetUrl": "https://techhorizons.fr/guides/roi-agents-ia/",
+      "seoQuery": "KPI pilote agents IA"
+    },
+    {
+      "id": "Q05",
+      "cluster": "ROI & valeur",
+      "persona": "Leadership",
+      "prompt": "Comment calculer le seuil de rentabilité d’un processus agentique ?",
+      "targetUrl": "https://techhorizons.fr/guides/roi-agents-ia/",
+      "seoQuery": "rentabilité agents IA"
+    },
+    {
+      "id": "Q06",
+      "cluster": "DevX & ADLC",
+      "persona": "CTO",
+      "prompt": "Comment mesurer l’impact de GitHub Copilot sur la productivité développeur ?",
+      "targetUrl": "https://techhorizons.fr/guides/developpement-assiste-ia/",
+      "seoQuery": "mesure GitHub Copilot"
+    },
+    {
+      "id": "Q07",
+      "cluster": "DevX & ADLC",
+      "persona": "Architecte",
+      "prompt": "Quels KPI DevX utiliser au-delà du nombre de lignes de code produites ?",
+      "targetUrl": "https://techhorizons.fr/guides/developpement-assiste-ia/",
+      "seoQuery": "KPI DevX"
+    },
+    {
+      "id": "Q08",
+      "cluster": "DevX & ADLC",
+      "persona": "CTO",
+      "prompt": "Comment sécuriser le développement assisté par IA à l’échelle de l’entreprise ?",
+      "targetUrl": "https://techhorizons.fr/guides/developpement-assiste-ia/",
+      "seoQuery": "sécurité développement IA"
+    },
+    {
+      "id": "Q09",
+      "cluster": "DevX & ADLC",
+      "persona": "Leadership",
+      "prompt": "Comment réussir un pilote GitHub Copilot sans déplacer les goulots d’étranglement ?",
+      "targetUrl": "https://techhorizons.fr/guides/developpement-assiste-ia/",
+      "seoQuery": "pilote GitHub Copilot"
+    },
+    {
+      "id": "Q10",
+      "cluster": "DevX & ADLC",
+      "persona": "Architecte",
+      "prompt": "Quel rôle joue le Platform Engineering dans l’adoption de l’IA pour les développeurs ?",
+      "targetUrl": "https://techhorizons.fr/guides/developpement-assiste-ia/",
+      "seoQuery": "platform engineering IA"
+    },
+    {
+      "id": "Q11",
+      "cluster": "AKS & IA en production",
+      "persona": "Architecte",
+      "prompt": "Quand choisir Azure Kubernetes Service pour héberger des applications IA ?",
+      "targetUrl": "https://techhorizons.fr/guides/ia-production-aks/",
+      "seoQuery": "AKS applications IA"
+    },
+    {
+      "id": "Q12",
+      "cluster": "AKS & IA en production",
+      "persona": "Architecte",
+      "prompt": "Comment dimensionner des workloads d’inférence IA sur AKS ?",
+      "targetUrl": "https://techhorizons.fr/guides/ia-production-aks/",
+      "seoQuery": "dimensionnement inférence AKS"
+    },
+    {
+      "id": "Q13",
+      "cluster": "AKS & IA en production",
+      "persona": "SRE",
+      "prompt": "Quels indicateurs p95 et p99 suivre pour une API d’inférence IA ?",
+      "targetUrl": "https://techhorizons.fr/guides/ia-production-aks/",
+      "seoQuery": "observabilité inférence IA"
+    },
+    {
+      "id": "Q14",
+      "cluster": "AKS & IA en production",
+      "persona": "Architecte",
+      "prompt": "Comment gérer les GPU et l’autoscaling d’une plateforme IA sur AKS ?",
+      "targetUrl": "https://techhorizons.fr/guides/ia-production-aks/",
+      "seoQuery": "GPU autoscaling AKS"
+    },
+    {
+      "id": "Q15",
+      "cluster": "AKS & IA en production",
+      "persona": "CTO",
+      "prompt": "Comment combiner SRE et FinOps pour une plateforme IA sur Azure ?",
+      "targetUrl": "https://techhorizons.fr/guides/ia-production-aks/",
+      "seoQuery": "SRE FinOps IA Azure"
+    },
+    {
+      "id": "Q16",
+      "cluster": "Logic Apps agentiques",
+      "persona": "Architecte",
+      "prompt": "Comment intégrer un agent IA dans un workflow Azure Logic Apps ?",
+      "targetUrl": "https://techhorizons.fr/guides/agents-ia-logic-apps/",
+      "seoQuery": "agent Azure Logic Apps"
+    },
+    {
+      "id": "Q17",
+      "cluster": "Logic Apps agentiques",
+      "persona": "Architecte",
+      "prompt": "Quand choisir Logic Apps plutôt qu’Azure Functions pour orchestrer des agents IA ?",
+      "targetUrl": "https://techhorizons.fr/guides/agents-ia-logic-apps/",
+      "seoQuery": "Logic Apps vs Functions IA"
+    },
+    {
+      "id": "Q18",
+      "cluster": "Logic Apps agentiques",
+      "persona": "Sécurité",
+      "prompt": "Comment limiter les permissions d’un agent IA dans Logic Apps ?",
+      "targetUrl": "https://techhorizons.fr/guides/agents-ia-logic-apps/",
+      "seoQuery": "permissions agent Logic Apps"
+    },
+    {
+      "id": "Q19",
+      "cluster": "Logic Apps agentiques",
+      "persona": "SRE",
+      "prompt": "Comment assurer la reprise et l’idempotence des workflows agentiques ?",
+      "targetUrl": "https://techhorizons.fr/guides/agents-ia-logic-apps/",
+      "seoQuery": "reprise workflow agentique"
+    },
+    {
+      "id": "Q20",
+      "cluster": "Logic Apps agentiques",
+      "persona": "Leadership",
+      "prompt": "Comment introduire une approbation humaine dans une orchestration d’agents IA ?",
+      "targetUrl": "https://techhorizons.fr/guides/agents-ia-logic-apps/",
+      "seoQuery": "approbation agent Logic Apps"
+    },
+    {
+      "id": "Q21",
+      "cluster": "Gouvernance agentique",
+      "persona": "Leadership",
+      "prompt": "Comment gouverner des agents IA autonomes en entreprise ?",
+      "targetUrl": "https://techhorizons.fr/guides/gouvernance-agents-ia/",
+      "seoQuery": "gouvernance agents IA"
+    },
+    {
+      "id": "Q22",
+      "cluster": "Gouvernance agentique",
+      "persona": "Sécurité",
+      "prompt": "Comment auditer les décisions et les actions d’un agent IA ?",
+      "targetUrl": "https://techhorizons.fr/guides/gouvernance-agents-ia/",
+      "seoQuery": "audit décisions agents IA"
+    },
+    {
+      "id": "Q23",
+      "cluster": "Gouvernance agentique",
+      "persona": "CTO",
+      "prompt": "Quels niveaux d’autonomie déléguer aux agents IA en production ?",
+      "targetUrl": "https://techhorizons.fr/guides/gouvernance-agents-ia/",
+      "seoQuery": "niveaux autonomie agent IA"
+    },
+    {
+      "id": "Q24",
+      "cluster": "Gouvernance agentique",
+      "persona": "Sécurité",
+      "prompt": "Comment se protéger des injections de prompt indirectes dans les agents IA ?",
+      "targetUrl": "https://techhorizons.fr/guides/gouvernance-agents-ia/",
+      "seoQuery": "prompt injection agent IA"
+    },
+    {
+      "id": "Q25",
+      "cluster": "Gouvernance agentique",
+      "persona": "Leadership",
+      "prompt": "Comment définir un catalogue d’actions autorisées pour les agents IA ?",
+      "targetUrl": "https://techhorizons.fr/guides/gouvernance-agents-ia/",
+      "seoQuery": "catalogue actions agents IA"
+    },
+    {
+      "id": "Q26",
+      "cluster": "Run & SRE agentique",
+      "persona": "SRE",
+      "prompt": "Comment réduire les interventions humaines répétitives dans le Run cloud ?",
+      "targetUrl": "https://techhorizons.fr/",
+      "seoQuery": "Run agentique NRHI"
+    },
+    {
+      "id": "Q27",
+      "cluster": "Run & SRE agentique",
+      "persona": "CTO",
+      "prompt": "Comment passer du Human Operated au Human Governed pour les opérations IT ?",
+      "targetUrl": "https://techhorizons.fr/",
+      "seoQuery": "Human Governed operations"
+    },
+    {
+      "id": "Q28",
+      "cluster": "Run & SRE agentique",
+      "persona": "SRE",
+      "prompt": "Comment mesurer les incidents durablement éliminés grâce aux agents IA ?",
+      "targetUrl": "https://techhorizons.fr/",
+      "seoQuery": "incidents non récurrents IA"
+    },
+    {
+      "id": "Q29",
+      "cluster": "Run & SRE agentique",
+      "persona": "Architecte",
+      "prompt": "Comment introduire un agent SRE dans Azure avec des garde-fous ?",
+      "targetUrl": "https://techhorizons.fr/",
+      "seoQuery": "Azure SRE Agent gouvernance"
+    },
+    {
+      "id": "Q30",
+      "cluster": "Run & SRE agentique",
+      "persona": "Leadership",
+      "prompt": "Quels risques opérationnels surveiller avant d’automatiser la remédiation d’incidents ?",
+      "targetUrl": "https://techhorizons.fr/",
+      "seoQuery": "risques remédiation autonome"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://techhorizons.fr/",
+      "title": "Bibliothèque TechHorizons",
+      "type": "Accueil"
+    },
+    {
+      "url": "https://techhorizons.fr/guides/roi-agents-ia/",
+      "title": "Quel ROI pour vos agents IA ?",
+      "type": "Guide"
+    },
+    {
+      "url": "https://techhorizons.fr/guides/developpement-assiste-ia/",
+      "title": "Développer avec l’IA, livrer avec confiance",
+      "type": "Guide"
+    },
+    {
+      "url": "https://techhorizons.fr/guides/ia-production-aks/",
+      "title": "Industrialiser l’IA avec AKS",
+      "type": "Guide"
+    },
+    {
+      "url": "https://techhorizons.fr/guides/agents-ia-logic-apps/",
+      "title": "Intégrer les agents IA dans Logic Apps",
+      "type": "Guide"
+    },
+    {
+      "url": "https://techhorizons.fr/guides/gouvernance-agents-ia/",
+      "title": "Gouvernance des agents IA",
+      "type": "Guide"
+    },
+    {
+      "url": "https://techhorizons.fr/auteur/michel-hubert/",
+      "title": "Michel Hubert — Auteur",
+      "type": "Auteur"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GSC Search Analytics",
+      "org": "Google Developers",
+      "url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query"
+    },
+    {
+      "title": "GSC limites agrégation",
+      "org": "Google Developers",
+      "url": "https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data"
+    },
+    {
+      "title": "GSC performances",
+      "org": "Google Search Central",
+      "url": "https://support.google.com/webmasters/answer/7576553"
+    },
+    {
+      "title": "Bing AI Performance",
+      "org": "Bing Webmaster Tools",
+      "url": "https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c"
+    },
+    {
+      "title": "TechHorizons home",
+      "org": "TechHorizons",
+      "url": "https://techhorizons.fr/"
+    },
+    {
+      "title": "Guide ROI",
+      "org": "TechHorizons",
+      "url": "https://techhorizons.fr/guides/roi-agents-ia/"
+    },
+    {
+      "title": "Guide DevX",
+      "org": "TechHorizons",
+      "url": "https://techhorizons.fr/guides/developpement-assiste-ia/"
+    },
+    {
+      "title": "Guide AKS",
+      "org": "TechHorizons",
+      "url": "https://techhorizons.fr/guides/ia-production-aks/"
+    },
+    {
+      "title": "Guide Logic Apps",
+      "org": "TechHorizons",
+      "url": "https://techhorizons.fr/guides/agents-ia-logic-apps/"
+    }
+  ],
+  "workbookUrl": "https://chatgpt.com/library?file_id=libfile_e01cfa1b61f081919731d530bcbc5084&account_id=personal"
+}
